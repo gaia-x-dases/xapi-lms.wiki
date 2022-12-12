@@ -1,4 +1,19 @@
 ## Workshop 4 - 2022-12-09
+
+### Attendees
+
+- Quitterie LUCAS (FUN)
+- Sergio Simonian (FUN/Université Cote d'Azur)
+- Wilfried Baradat (FUN) 
+- Azim Roussanaly (LORIA)
+- Madjid Sadallah (IMT Atlantique)
+- Samuel Imbert (Profenpoche)
+- Matthieu Massé (Edtake)
+- Matt (Inokufu)
+- Sébastien Fraysse
+- Victorien Flon-Beulin (MySG)
+- Vincent Escudé (Profenpoche)
+
 ## Workshop 3 - 2022-10-04
 
 ### Attendees

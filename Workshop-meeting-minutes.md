@@ -24,7 +24,7 @@
 
 :writing_hand: Profiles in development
         
-## Discussion
+## Discussions
 
 ### ADLNET server presentation
 

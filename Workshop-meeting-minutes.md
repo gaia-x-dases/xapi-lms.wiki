@@ -1,6 +1,6 @@
-## Workshop 4 - 2022-12-09
+# Workshop 4 - 2022-12-09
 
-### Attendees
+## Attendees
 
 - Quitterie LUCAS (FUN)
 - Sergio Simonian (FUN/Université Cote d'Azur)
@@ -9,14 +9,88 @@
 - Madjid Sadallah (IMT Atlantique)
 - Samuel Imbert (Profenpoche)
 - Matthieu Massé (Edtake)
-- Matt (Inokufu)
+- Matt Sonnati (Inokufu)
 - Sébastien Fraysse
 - Victorien Flon-Beulin (MySG)
 - Vincent Escudé (Profenpoche)
 
-## Workshop 3 - 2022-10-04
+## Agenda
 
-### Attendees
+:globe_with_meridians: [Github's repository presentation](https://github.com/gaia-x-dases/common-profile)
+
+:globe_with_meridians: [ADLNET server presentation](https://profiles.adlnet.gov/organization/e8c5169e-3b55-45e5-a03f-8ec20f4db1a0)
+
+:factory: Profile redaction process
+
+:writing_hand: Profiles in development
+        
+## Discussion
+
+### ADLNET server presentation
+
+It is recommended to use the schema domain name for definition of new concepts IRI
+
+```
+http://schema.dases.eu/xapi/profile/NOM_DU_PROFILE/extension/NOM_DU_CONCEPT)
+```
+
+For example, see the concepts defined in the [DASES Common Profile](http://schema.dases.eu/xapi/profile/common)
+
+### Profiles in development
+
+Forum and virtual classrooms profiles are being developed. 
+
+Sébastien Fraysse: [as an example for the forum, 3 xAPI traces modeled as part of the creation of a Moodle plugin](https://doc.xapi.fr/profiles/moodle/events_forum)
+
+### Profile redaction process
+
+Azim Roussanaly:
+- proposes a two-step approach: recipe elaboration (statement example) then profile definition
+- xAPI are applicable to other activities, not only educational. The verbs define the field of application
+
+Feedback process on xAPI profile: [declare issues on Github repository](https://github.com/gaia-x-dases/common-profile/issues)
+
+Quitterie : the profile redaction process will be documented on the Github repo wiki tool
+
+Matt : Document also IRI definition schema on the wiki
+
+### Github's repository presentation
+
+Sébastien :
+    - ajouter sur github des repo pour chaque xAPI profile du groupe de travail
+    - utiliser les issues de github
+
+### Other discussions
+
+#### Communication tool
+
+[Slack Prometheus Skills and Education instance](https://join.slack.com/t/prometheusski-vic8737/shared_invite/zt-1lc2k1q1v-Rx3vv97U9NjfKNKSXsA99A) for informal discussion rather than mails
+
+The `#xapi-profile` channel is dedicated to this working group.
+
+#### Profenpoche use of xAPI  (Samuel Imbert) 
+
+- What about the conversion of trace datasets with a proprietary profile to the common profile?
+- Beware of the barrier to data sharing => how to facilitate/automate data conversion
+- Data cleaning/anonymization functionality to facilitate sharing
+
+#### Edtake use of xAPI (Matthieu Massé)
+
+Is it possible to use xAPI profiles to track pedagogical conception activities? 
+
+Track feedback from trainers/educational designers on the selection of learning objects according to its constraints, educational objectives, etc.
+
+## Conclusion
+
+:date: Next meeting planned in January with a framadate
+
+:memo: (Quitterie) Write profile definition process on Github wiki (include the use of schema for IRI concepts definition)
+
+:speech_balloon: (Quitterie) Investigate for discussion tool on Github
+
+# Workshop 3 - 2022-10-04
+
+## Attendees
 
 * Claudio Cimelli
 * Sébastien Fraysse
@@ -29,7 +103,7 @@
 * Sergio Simonian
 * Matt Sonnati
 
-### Previous actions
+## Previous actions
 
 * Learning analytics infrastructure
 * xAPI profiles draft
@@ -44,7 +118,7 @@ Est-ce un soucis d'avoir un anglophone d'edx qui nous rejoint ?
 
 Azim: hiérarchiser le travail de création des profils xAPI (conception et écriture des profils xAPI) => structurer le travail des workshops en fonction 
 
-### News
+## News
 
 * Moodle xAPI profile Working group ?
 
@@ -73,7 +147,7 @@ Azim: hiérarchiser le travail de création des profils xAPI (conception et écr
 * Une nouvelle version majeure de TraxLRS va sortir sous peu. Elle va partir en test chez les sponsors (le LORIA entre autres) !
 
 
-### Actions
+## Actions
 
 * Mettre en place une cartographie (ontologie ?) des verbes que l'on pourrait utiliser
 * Séparation workshop (hands-on) pour définir des profiles des sessions plus généralistes autour des learning analytics
@@ -85,7 +159,7 @@ Azim: hiérarchiser le travail de création des profils xAPI (conception et écr
     - DATASIM https://cljdoc.org/d/com.yetanalytics/datasim/0.1.11/doc/readme
 
 
-### Tools and communication
+## Tools and communication
 
 * Slack with a free account for non-profit organization
 * GitHub organization: https://github.com/gaia-x-dases/common-profile
@@ -95,15 +169,15 @@ Azim: hiérarchiser le travail de création des profils xAPI (conception et écr
 * Fonctionnement asynchrone avec GitHub reviews après design dans l'interface d'ADLNet ?
 
 
-### Roadmap (proposal)
+## Roadmap (proposal)
 
-#### xAPI profiles
+### xAPI profiles
 
 * Finalisation des événements d'enrollment / unenrollment 👉 Date ?
 * Quizz (problem check / learner assessment) 👉 Date ?
 * AR/VR 👉 Date ?
 
-#### LRS Benchmark tool
+### LRS Benchmark tool
 
 * LBT (LRS Benchmak Tool) : https://github.com/orgs/gaia-x-dases/lbt  (privé semble-t-il // il n'est pas encore en ligne !)
   - 👉 Date? 
@@ -111,9 +185,9 @@ Azim: hiérarchiser le travail de création des profils xAPI (conception et écr
     - Sébastien Fraysse (si autorisé :) pour aider à définir le protocole)
 
 
-### Inscrivez vous !
+## Inscrivez vous !
 
-#### Workshop xAPI profiles (1h bi-mensuel / hebdo ?)
+### Workshop xAPI profiles (1h bi-mensuel / hebdo ?)
 
 * Quitterie Lucas
 * Julien Maupetit
@@ -124,17 +198,17 @@ Azim: hiérarchiser le travail de création des profils xAPI (conception et écr
 * Claudio Cimelli - je regarde si quelqu'un peut être intéréssé
 * Sébastien Fraysse
 * Matt Sonnati
-* Vincent Le gloahec (Rennes1 - v.legloahec@alkante.com)
+* Vincent Le gloahec
 
-#### LRS Benchmark
+### LRS Benchmark
 
 * Quitterie Lucas
 * Julien Maupetit
 * Sébastien Fraysse
 * Matt Sonnati
-* Vincent Le gloahec (Rennes1 - v.legloahec@alkante.com)
+* Vincent Le gloahec
 
-#### Actualité traces
+### Actualité traces
 
 * Quitterie Lucas
 * Julien Maupetit
@@ -143,8 +217,4 @@ Azim: hiérarchiser le travail de création des profils xAPI (conception et écr
 * Claudio Cimelli 
 * Sébastien Fraysse
 * Azim Roussanaly
-* Vincent Le gloahec (Rennes1 - v.legloahec@alkante.com)
-
-## Workshop 2 
-
-## Workshop 1
+* Vincent Le gloahec
